@@ -2391,11 +2391,7 @@
     .card, .limit-tracker { scroll-margin-top: 84px; }
     .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
     .brand-sub { overflow: hidden; text-overflow: ellipsis; }
-    .mode-btn {
-      min-height: 40px; padding: 8px 13px; border-radius: 999px;
-      font-size: 13.5px; font-weight: 900; white-space: nowrap;
-      background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.45); color: #bbf7d0;
-    }
+    .mode-btn { min-height: 40px; padding: 8px 13px; border-radius: 999px; font-size: 13.5px; font-weight: 900; white-space: nowrap; background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.45); color: #bbf7d0; }
     body.mode-expert .mode-btn { background: rgba(226, 184, 87, 0.16); border-color: var(--border-gold); color: var(--gold-bright); }
     @media (max-width: 420px) {
       body.mode-expert .brand-icon { display: none; }
@@ -2405,18 +2401,9 @@
     .bottom-nav.cols-4 { grid-template-columns: repeat(4, 1fr); }
     .welcome-card { background: linear-gradient(150deg, rgba(20, 98, 67, 0.5), rgba(19, 32, 45, 0.96)); border-color: var(--border-gold); }
     .welcome-steps { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
-    .welcome-step {
-      display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
-      padding: 12px 14px; min-height: 62px; border-radius: 15px;
-      background: rgba(0, 0, 0, 0.28); border: 1px solid var(--border-subtle);
-      transition: transform 0.12s ease, border-color 0.12s ease;
-    }
+    .welcome-step { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; min-height: 62px; border-radius: 15px; background: rgba(0, 0, 0, 0.28); border: 1px solid var(--border-subtle); transition: transform 0.12s ease, border-color 0.12s ease; }
     .welcome-step:active { transform: scale(0.99); border-color: var(--gold); }
-    .ws-num {
-      width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
-      background: linear-gradient(135deg, #f7d47c, #d4a13c); color: #161108;
-      font-weight: 900; font-size: 16px; display: inline-flex; align-items: center; justify-content: center;
-    }
+    .ws-num { width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, #f7d47c, #d4a13c); color: #161108; font-weight: 900; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; }
     .ws-body { display: flex; flex-direction: column; flex: 1; min-width: 0; line-height: 1.35; }
     .ws-body strong { font-size: 16.5px; color: #fff; }
     .ws-body span { font-size: 13.5px; color: var(--text-muted); }
@@ -2427,16 +2414,12 @@
     .action-card.a-check { border-top-color: #0ea5e9; }
     .action-card.a-call { border-top-color: #16a34a; }
     .action-card.a-raise { border-top-color: #eab308; }
-    .action-card.a-fold { border-top-color: #64748b; }
     .a-name { font-size: 18px; font-weight: 900; color: #fff; }
     .a-when { font-size: 13px; font-weight: 800; color: var(--gold-bright); margin: 2px 0 6px; }
     .action-card p { margin: 0; font-size: 14.5px; color: #d6e0ea; line-height: 1.55; }
     .house-rules { margin: 4px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 9px; font-size: 15.5px; color: #e2e8f0; line-height: 1.6; }
     .house-rules strong { color: var(--gold-bright); }
-    .more-details summary {
-      cursor: pointer; list-style: none; font-size: 18px; font-weight: 900;
-      display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 40px;
-    }
+    .more-details summary { cursor: pointer; list-style: none; font-size: 18px; font-weight: 900; display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 40px; }
     .more-details summary::-webkit-details-marker { display: none; }
     .more-details summary::after { content: "▼"; font-size: 13px; color: var(--gold-bright); transition: transform 0.18s ease; flex-shrink: 0; }
     .more-details[open] summary::after { transform: rotate(180deg); }
@@ -2467,66 +2450,32 @@
       </div>
       <div class="top-actions">
         <button type="button" id="topTimerPill" class="top-status-pill expert-only" aria-label="타이머 탭으로 이동">
-          <span class="dot"></span>
-          <span id="topTimerText">Lv1 · 20:00</span>
+          <span class="dot"></span><span id="topTimerText">Lv1 · 20:00</span>
         </button>
         <button type="button" id="modeBtn" class="mode-btn">🐣 초보</button>
       </div>
     </header>
 
     <main class="main-content">
-      <!-- TAB: 배우기 -->
       <section id="panel-learn" class="tab-panel active" aria-label="배우기">
         <div class="card welcome-card">
           <h2 class="card-title">👋 처음이세요? 이 순서대로 하면 돼요</h2>
           <p class="card-sub" style="color:#dbe4ee;">규칙을 다 외울 필요 없어요. 게임하면서 이 앱을 옆에 두고 보면 됩니다.</p>
           <div class="welcome-steps">
-            <button type="button" class="welcome-step" data-go-tab="chips">
-              <span class="ws-num">1</span>
-              <span class="ws-body"><strong>칩 나누기</strong><span>한 사람당 칩 몇 개씩 줄지 확인</span></span>
-              <span class="ws-arrow">›</span>
-            </button>
-            <button type="button" class="welcome-step" data-go-tab="table">
-              <span class="ws-num">2</span>
-              <span class="ws-body"><strong>버튼 3개 놓기</strong><span>딜러·SB·BB가 누구인지 확인</span></span>
-              <span class="ws-arrow">›</span>
-            </button>
-            <button type="button" class="welcome-step" data-go-anchor="stepperCard">
-              <span class="ws-num">3</span>
-              <span class="ws-body"><strong>한 판 순서 따라 하기</strong><span>6단계로 하나씩 넘겨 보기</span></span>
-              <span class="ws-arrow">›</span>
-            </button>
-            <button type="button" class="welcome-step" data-go-anchor="simSection">
-              <span class="ws-num">4</span>
-              <span class="ws-body"><strong>한 판 미리보기</strong><span>가족 6명이 치는 장면을 자동 재생</span></span>
-              <span class="ws-arrow">›</span>
-            </button>
+            <button type="button" class="welcome-step" data-go-tab="chips"><span class="ws-num">1</span><span class="ws-body"><strong>칩 나누기</strong><span>500 · 1,000 · 1,500점 중 선택</span></span><span class="ws-arrow">›</span></button>
+            <button type="button" class="welcome-step" data-go-tab="table"><span class="ws-num">2</span><span class="ws-body"><strong>버튼 3개 놓기</strong><span>딜러·SB·BB가 누구인지 확인</span></span><span class="ws-arrow">›</span></button>
+            <button type="button" class="welcome-step" data-go-anchor="stepperCard"><span class="ws-num">3</span><span class="ws-body"><strong>한 판 순서 따라 하기</strong><span>6단계로 하나씩 넘겨 보기</span></span><span class="ws-arrow">›</span></button>
+            <button type="button" class="welcome-step" data-go-anchor="simSection"><span class="ws-num">4</span><span class="ws-body"><strong>한 판 미리보기</strong><span>가족 6명이 치는 장면을 자동 재생</span></span><span class="ws-arrow">›</span></button>
           </div>
         </div>
 
         <div class="card">
           <h2 class="card-title" style="margin-bottom:12px;">🙋 내 차례엔 4개 중 하나만 고르세요</h2>
           <div class="action-grid">
-            <div class="action-card a-check">
-              <div class="a-name">체크</div>
-              <div class="a-when">앞에서 아무도 안 걸었을 때</div>
-              <p>칩을 안 내고 “체크”라고 말해 차례를 넘겨요.</p>
-            </div>
-            <div class="action-card a-call">
-              <div class="a-name">콜</div>
-              <div class="a-when">앞사람이 걸었을 때</div>
-              <p>앞사람과 <strong>같은 금액</strong>을 맞춰 내요. 이미 낸 칩이 있으면 <strong>차액만</strong> 내요.</p>
-            </div>
-            <div class="action-card a-raise">
-              <div class="a-name">레이즈</div>
-              <div class="a-when">패가 좋을 때</div>
-              <p>지금 금액의 <strong>2배</strong>로 올려요. 한 라운드에 <strong>3번까지</strong>만.</p>
-            </div>
-            <div class="action-card a-fold">
-              <div class="a-name">폴드</div>
-              <div class="a-when">패가 안 좋을 때</div>
-              <p>카드를 엎고 이번 판을 포기해요. 이미 낸 칩은 돌려받지 못해요.</p>
-            </div>
+            <div class="action-card a-check"><div class="a-name">체크</div><div class="a-when">앞에서 아무도 안 걸었을 때</div><p>칩을 안 내고 “체크”라고 말해 차례를 넘겨요.</p></div>
+            <div class="action-card a-call"><div class="a-name">콜</div><div class="a-when">앞사람이 걸었을 때</div><p>앞사람과 <strong>같은 금액</strong>을 맞춰 내요. 이미 낸 칩이 있으면 <strong>차액만</strong> 내요.</p></div>
+            <div class="action-card a-raise"><div class="a-name">레이즈</div><div class="a-when">패가 좋을 때</div><p>지금 금액의 <strong>2배</strong>로 올려요. 한 라운드에 <strong>3번까지</strong>만.</p></div>
+            <div class="action-card a-fold"><div class="a-name">폴드</div><div class="a-when">패가 안 좋을 때</div><p>카드를 엎고 이번 판을 포기해요. 이미 낸 칩은 돌려받지 못해요.</p></div>
           </div>
           <div class="burn-tip">🗣️ 칩을 내기 전에 “콜!”, “레이즈!”처럼 <strong>말로 먼저</strong> 하세요. 말없이 큰 칩 1개만 내면 <strong>콜</strong>로 봐요.</div>
         </div>
@@ -2621,7 +2570,6 @@
         </div>
 
         <div class="section-label">더 알고 싶을 때</div>
-
         <details class="card more-details">
           <summary><span>📍 딜러·SB·BB 자리별 유불리<small>어느 자리가 유리한지</small></span></summary>
           <div class="pos-compare-list">
@@ -2689,7 +2637,6 @@
         </div>
       </section>
 
-      <!-- TAB: 칩 준비 -->
       <!-- TAB 5: 칩 분배 -->
       <section id="panel-chips" class="tab-panel" aria-label="6인 칩 분배기">
         <div class="card">
@@ -2698,12 +2645,14 @@
             <span class="card-sub">SB 5 / BB 10 기준</span>
           </div>
 
-          <p class="card-sub" style="margin-bottom:12px;">👉 모두 <strong>같은 양</strong>으로 시작해요. 아래 표의 <strong>“1인당” 개수</strong>만큼 한 사람씩 나눠 주세요.</p>
-          <div class="segmented" style="margin-bottom: 12px;" role="tablist" aria-label="시작 스택 프리셋">
-            <button type="button" id="preset1000Btn" class="seg-btn active">가볍게 1,000점 (100BB)</button>
-            <button type="button" id="preset1500Btn" class="seg-btn">길게 1,500점 (150BB)</button>
+          <p class="card-sub" style="margin-bottom:12px;">👉 모두 <strong>같은 양</strong>으로 시작해요. 게임 길이를 고른 뒤 아래 표의 <strong>“1인당” 개수</strong>만큼 한 사람씩 나눠 주세요.</p>
+          <div class="segmented cols-3" style="margin-bottom: 8px;" role="group" aria-label="시작 칩 선택">
+            <button type="button" class="seg-btn round-btn" data-preset="500"><span>500점</span><small>짧게 · 50BB</small></button>
+            <button type="button" class="seg-btn round-btn active" data-preset="1000"><span>1,000점</span><small>보통 · 100BB</small></button>
+            <button type="button" class="seg-btn round-btn" data-preset="1500"><span>1,500점</span><small>길게 · 150BB</small></button>
           </div>
 
+          <p class="card-sub" id="presetHint" style="margin-bottom:12px;"></p>
           <div class="chip-summary-grid">
             <div class="stat-tile">
               <div class="k">1인 시작 점수</div>
@@ -2747,7 +2696,6 @@
         </div>
       </section>
 
-      <!-- TAB: 게임 진행 -->
       <section id="panel-table" class="tab-panel" aria-label="게임 진행">
         <div class="card">
           <div class="card-title-row">
@@ -2755,24 +2703,18 @@
             <span class="card-sub">눌러서 바꿀 수 있어요</span>
           </div>
           <div id="roundSeg" class="segmented cols-4" style="margin-bottom:10px;" role="group" aria-label="베팅 라운드 선택"></div>
-
           <div id="winnerBanner" class="winner-banner">
             <div style="font-size:13px; color:var(--gold-bright); font-weight:800;">🏆 게임 종료! 최후의 1인</div>
             <div id="winnerNameText" style="font-size:22px; font-weight:900; margin-top:2px;">-</div>
           </div>
-
           <div class="first-act-banner">
             <div style="min-width:0;">
               <div class="first-act-label" id="firstActLabel">⚡ 먼저 말할 사람</div>
               <div class="first-act-name" id="firstActName">-</div>
               <div class="first-act-order" id="firstActOrder">순서: -</div>
             </div>
-            <div class="hand-badge">
-              <div class="lbl">현재 판</div>
-              <div class="val" id="handCountText">#1</div>
-            </div>
+            <div class="hand-badge"><div class="lbl">현재 판</div><div class="val" id="handCountText">#1</div></div>
           </div>
-
           <div class="table-stage" aria-label="6인 가족 원형 포커 테이블">
             <div class="poker-rail">
               <div class="poker-felt">
@@ -2784,25 +2726,11 @@
             </div>
             <div id="seatsLayer"></div>
           </div>
-
           <div class="button-legend">
-            <div class="legend-item">
-              <div><span class="pbtn pbtn-d">DEALER 흰색</span></div>
-              <div class="l-name" id="legendDealer">아빠</div>
-              <div class="l-desc">카드 돌리기</div>
-            </div>
-            <div class="legend-item">
-              <div><span class="pbtn pbtn-sb">SB 보라</span></div>
-              <div class="l-name" id="legendSB">엄마</div>
-              <div class="l-desc" id="legendSBVal">5 내기</div>
-            </div>
-            <div class="legend-item">
-              <div><span class="pbtn pbtn-bb">BB 노랑</span></div>
-              <div class="l-name" id="legendBB">행석</div>
-              <div class="l-desc" id="legendBBVal">10 내기</div>
-            </div>
+            <div class="legend-item"><div><span class="pbtn pbtn-d">DEALER 흰색</span></div><div class="l-name" id="legendDealer">아빠</div><div class="l-desc">카드 돌리기</div></div>
+            <div class="legend-item"><div><span class="pbtn pbtn-sb">SB 보라</span></div><div class="l-name" id="legendSB">엄마</div><div class="l-desc" id="legendSBVal">5 내기</div></div>
+            <div class="legend-item"><div><span class="pbtn pbtn-bb">BB 노랑</span></div><div class="l-name" id="legendBB">행석</div><div class="l-desc" id="legendBBVal">10 내기</div></div>
           </div>
-
           <button type="button" id="nextRoundBtn" class="btn-secondary full-btn">다음 라운드 →</button>
           <div class="btn-row">
             <button type="button" id="prevHandBtn" class="btn-secondary">↩ 이전 판</button>
@@ -2818,18 +2746,9 @@
           </div>
           <p class="card-sub" id="limitRoundText">누가 베팅·레이즈할 때마다 아래 노란 버튼을 눌러 주세요.</p>
           <div class="limit-stats">
-            <div class="limit-stat">
-              <div class="k" id="limitCurrentLabel">콜 금액</div>
-              <div class="v" id="limitCurrentBet">10</div>
-            </div>
-            <div class="limit-stat accent" id="limitNextBox">
-              <div class="k" id="limitNextLabel">레이즈하면</div>
-              <div class="v" id="limitNextRaise">20</div>
-            </div>
-            <div class="limit-stat" id="limitCountBox">
-              <div class="k">레이즈 횟수</div>
-              <div class="v" id="limitRaiseCount">0 / 3</div>
-            </div>
+            <div class="limit-stat"><div class="k" id="limitCurrentLabel">콜 금액</div><div class="v" id="limitCurrentBet">10</div></div>
+            <div class="limit-stat accent" id="limitNextBox"><div class="k" id="limitNextLabel">레이즈하면</div><div class="v" id="limitNextRaise">20</div></div>
+            <div class="limit-stat" id="limitCountBox"><div class="k">레이즈 횟수</div><div class="v" id="limitRaiseCount">0 / 3</div></div>
           </div>
           <div id="raiseLadder" class="raise-ladder"></div>
           <div id="capBanner" class="cap-banner">🛑 3번 다 올렸어요! 이제는 <strong>콜</strong> 또는 <strong>폴드</strong>만 가능합니다.</div>
@@ -2922,7 +2841,7 @@
         </div>
       </section>
 
-      <!-- TAB: 타이머 (숙련 모드 전용) -->
+      <!-- TAB 4: 타이머 -->
       <section id="panel-timer" class="tab-panel" aria-label="블라인드 타이머 (숙련 모드)">
         <div class="card level-explain-box">
           <h2 class="card-title" style="margin-bottom:4px;">📈 레벨(Lv1~Lv10)이란?</h2>
@@ -3025,8 +2944,7 @@
       const MAX_RAISES = 3;
       const BLIND_LEVELS = Array.from({ length: 10 }, (_, i) => {
         const bb = (i + 1) * 10;
-        const sb = bb / 2;
-        return { level: i + 1, sb, bb, r1: bb * 2, r2: bb * 4, r3: bb * 8 };
+        return { level: i + 1, sb: bb / 2, bb, r1: bb * 2, r2: bb * 4, r3: bb * 8 };
       });
       const ROUNDS = [
         { key: 'preflop', name: '프리플롭', desc: '손패 2장' },
@@ -3035,8 +2953,16 @@
         { key: 'river', name: '리버', desc: '바닥 5장' }
       ];
       const ROUND_KEYS = ROUNDS.map(r => r.key);
-
       const CHIP_PRESETS = {
+          500: {
+            chips: [
+              { value: 5, color: '흰색', cls: 'chip-white', perPlayer: 10 },
+              { value: 10, color: '빨강', cls: 'chip-red', perPlayer: 10 },
+              { value: 20, color: '초록', cls: 'chip-green', perPlayer: 5 },
+              { value: 50, color: '파랑', cls: 'chip-blue', perPlayer: 3 },
+              { value: 100, color: '검정', cls: 'chip-black', perPlayer: 1 }
+            ]
+          },
         1000: {
           chips: [
             { value: 5, color: '흰색', cls: 'chip-white', perPlayer: 10 },
@@ -3058,6 +2984,12 @@
       };
 
       
+      const PRESET_KEYS = [500, 1000, 1500];
+      const PRESET_HINTS = {
+        500: '⚡ <strong>짧게</strong> · BB 10 기준 50번 분량이에요. 한 라운드에 3번 다 올리면(80점) 칩이 빨리 줄어서 게임이 금방 끝나요.',
+        1000: '👍 <strong>보통</strong> · BB 10 기준 100번 분량이에요. 처음 하는 가족에게 추천해요.',
+        1500: '🕰️ <strong>길게</strong> · BB 10 기준 150번 분량이에요. 오래 즐기고 싶을 때 좋아요.'
+      };
       const GLOSSARY_TERMS = [
         { term: '체크', cat: '액션', desc: '내 앞에 아무도 베팅하지 않았을 때 칩을 안 내고 “체크”라고 말하며 차례를 넘기는 것.' },
         { term: '콜', cat: '액션', desc: '앞사람이 건 금액과 똑같이 맞춰 내고 계속 참여하는 것. 이미 낸 칩이 있으면 차액만 내요.' },
@@ -3097,20 +3029,7 @@
       
 
       function defaultState() {
-        return {
-          mode: 'beginner',
-          outFlags: [false, false, false, false, false, false],
-          dealerIdx: 0,
-          handCount: 1,
-          history: [],
-          phase: 'preflop',
-          betStep: 0,
-          levelIdx: 0,
-          durationMin: 20,
-          remainingSec: 20 * 60,
-          soundOn: true,
-          chipPreset: 1000
-        };
+        return { mode: 'beginner', outFlags: [false, false, false, false, false, false], dealerIdx: 0, handCount: 1, history: [], phase: 'preflop', betStep: 0, levelIdx: 0, durationMin: 20, remainingSec: 20 * 60, soundOn: true, chipPreset: 1000 };
       }
       function loadState() {
         const s = defaultState();
@@ -3133,25 +3052,18 @@
           if (Number.isFinite(p.remainingSec) && p.remainingSec >= 0 && p.remainingSec <= s.durationMin * 60) s.remainingSec = Math.floor(p.remainingSec);
           else s.remainingSec = s.durationMin * 60;
           if (typeof p.soundOn === 'boolean') s.soundOn = p.soundOn;
-          if (p.chipPreset === 1000 || p.chipPreset === 1500) s.chipPreset = p.chipPreset;
+          if (PRESET_KEYS.includes(p.chipPreset)) s.chipPreset = p.chipPreset;
         } catch (e) {}
         return s;
       }
 
       const state = loadState();
       let currentTab = 'learn';
-      let timerInterval = null;
-      let timerRunning = false;
-      let timerFlashing = false;
-      let guideStepIdx = 0;
-      let glossaryCat = '전체';
-      let audioCtx = null;
-      let toastTimer = null;
+      let timerInterval = null, timerRunning = false, timerFlashing = false;
+      let guideStepIdx = 0, glossaryCat = '전체', audioCtx = null, toastTimer = null;
       const $ = id => document.getElementById(id);
 
-      function saveState() {
-        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-      }
+      function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {} }
       function showToast(msg) {
         const el = $('toast');
         el.textContent = msg;
@@ -3165,7 +3077,6 @@
       const roundInfo = () => ROUNDS.find(r => r.key === state.phase) || ROUNDS[0];
       const blindText = lv => (isExpert() ? `Lv${lv.level} · ` : '') + `SB ${lv.sb} / BB ${lv.bb}`;
 
-      // ---------- Audio ----------
       function ensureAudio() {
         if (!audioCtx) {
           const AC = window.AudioContext || window.webkitAudioContext;
@@ -3198,17 +3109,9 @@
         return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
       }
 
-      // ---------- Seats / positions ----------
-      function getActiveSeats() {
-        const out = [];
-        for (let i = 0; i < 6; i++) if (!state.outFlags[i]) out.push(i);
-        return out;
-      }
+      function getActiveSeats() { const out = []; for (let i = 0; i < 6; i++) if (!state.outFlags[i]) out.push(i); return out; }
       function nextActiveFrom(startIdx, activeSet) {
-        for (let step = 1; step <= 6; step++) {
-          const idx = (startIdx + step) % 6;
-          if (activeSet.has(idx)) return idx;
-        }
+        for (let step = 1; step <= 6; step++) { const idx = (startIdx + step) % 6; if (activeSet.has(idx)) return idx; }
         return startIdx;
       }
       function getPositions() {
@@ -3218,10 +3121,8 @@
         if (activeIds.length === 1) return { activeCount: 1, dealer: activeIds[0], sb: -1, bb: -1, firstAct: -1, order: [activeIds[0]], winner: activeIds[0] };
         const dealer = activeSet.has(state.dealerIdx) ? state.dealerIdx : nextActiveFrom(state.dealerIdx, activeSet);
         if (activeIds.length === 2) {
-          const sb = dealer;
-          const bb = nextActiveFrom(dealer, activeSet);
-          const firstAct = isPreflop() ? sb : bb;
-          return { activeCount: 2, dealer, sb, bb, firstAct, order: isPreflop() ? [sb, bb] : [bb, sb], headsUp: true };
+          const sb = dealer, bb = nextActiveFrom(dealer, activeSet);
+          return { activeCount: 2, dealer, sb, bb, firstAct: isPreflop() ? sb : bb, order: isPreflop() ? [sb, bb] : [bb, sb], headsUp: true };
         }
         const sb = nextActiveFrom(dealer, activeSet);
         const bb = nextActiveFrom(sb, activeSet);
@@ -3232,26 +3133,14 @@
         return { activeCount: activeIds.length, dealer, sb, bb, firstAct, order, headsUp: false };
       }
 
-      // ---------- Betting ladder ----------
       function getLadder() {
         const lv = curLv();
-        if (isPreflop()) {
-          return [
-            { amt: lv.bb, lbl: '기본' }, { amt: lv.r1, lbl: '1번째' }, { amt: lv.r2, lbl: '2번째' }, { amt: lv.r3, lbl: '3번째·끝' }
-          ];
-        }
-        return [
-          { amt: 0, lbl: '체크' }, { amt: lv.bb, lbl: '첫 베팅' }, { amt: lv.r1, lbl: '1번째' }, { amt: lv.r2, lbl: '2번째' }, { amt: lv.r3, lbl: '3번째·끝' }
-        ];
+        if (isPreflop()) return [{ amt: lv.bb, lbl: '기본' }, { amt: lv.r1, lbl: '1번째' }, { amt: lv.r2, lbl: '2번째' }, { amt: lv.r3, lbl: '3번째·끝' }];
+        return [{ amt: 0, lbl: '체크' }, { amt: lv.bb, lbl: '첫 베팅' }, { amt: lv.r1, lbl: '1번째' }, { amt: lv.r2, lbl: '2번째' }, { amt: lv.r3, lbl: '3번째·끝' }];
       }
       function raisesUsed() { return isPreflop() ? state.betStep : Math.max(0, state.betStep - 1); }
-      function clampBetStep() {
-        const max = getLadder().length - 1;
-        if (state.betStep > max) state.betStep = max;
-        if (state.betStep < 0) state.betStep = 0;
-      }
+      function clampBetStep() { const max = getLadder().length - 1; state.betStep = Math.max(0, Math.min(state.betStep, max)); }
 
-      // ---------- Mode ----------
       function renderMode() {
         const exp = isExpert();
         document.body.classList.toggle('mode-expert', exp);
@@ -3272,55 +3161,36 @@
         renderAll();
         showToast(mode === 'expert' ? '🎓 숙련 모드: 레벨·타이머 표시' : '🐣 초보 모드: SB 5 / BB 10 고정');
       }
-      function openModal(id) { $(id).classList.add('open'); }
-      function closeModal(id) { $(id).classList.remove('open'); }
+      const openModal = id => $(id).classList.add('open');
+      const closeModal = id => $(id).classList.remove('open');
 
-      // ---------- Learn tab ----------
       function getWalkthroughSteps() {
         const lv = curLv();
         return [
-          {
-            short: '준비', badge: 'STEP 1 · 시작 준비', actor: `SB ${lv.sb} / BB ${lv.bb}`,
-            title: '카드 섞기 & 의무 베팅 내기',
+          { short: '준비', badge: 'STEP 1 · 시작 준비', actor: `SB ${lv.sb} / BB ${lv.bb}`, title: '카드 섞기 & 의무 베팅 내기',
             desc: `<strong>DEALER(흰색)</strong>가 카드를 섞고, <strong>SB(보라)</strong>는 ${lv.sb}점 · <strong>BB(노랑)</strong>는 ${lv.bb}점을 앞에 꺼내 놓습니다.`,
             bullets: ['DEALER는 SB부터 시계 방향으로 1장씩 2바퀴(총 2장) 돌립니다.', '고정 순서: 아빠 → 엄마 → 행석 → 예지 → 장호 → 채영.', '받은 카드 2장은 나만 몰래 봐요.'],
-            tip: isExpert() ? '💡 흰색 5칩은 홀수 레벨(Lv1·3·5·7·9) SB용으로 끝까지 계속 사용해요!' : '💡 흰색 5칩은 SB를 낼 때 필요하니 끝까지 보관하세요!'
-          },
-          {
-            short: '프리플롭', badge: 'STEP 2 · 첫 베팅', actor: '시작: BB 다음 사람',
-            title: '프리플롭 (손패 2장만 보고 베팅)',
+            tip: isExpert() ? '💡 흰색 5칩은 홀수 레벨(Lv1·3·5·7·9) SB용으로 끝까지 계속 사용해요!' : '💡 흰색 5칩은 SB를 낼 때 필요하니 끝까지 보관하세요!' },
+          { short: '프리플롭', badge: 'STEP 2 · 첫 베팅', actor: '시작: BB 다음 사람', title: '프리플롭 (손패 2장만 보고 베팅)',
             desc: `<strong>BB 다음 사람</strong>부터 시계 방향으로 콜(${lv.bb}), 레이즈(<strong>${lv.r1}→${lv.r2}→${lv.r3}</strong>), 폴드 중 하나를 골라요.`,
             bullets: [`레이즈는 항상 <strong>2배</strong>! 한 라운드에 <strong>3번(최대 ${lv.r3})</strong>까지만 올릴 수 있어요.`, '아무도 레이즈 안 하면 BB는 추가 칩 없이 체크할 수 있어요.', '누가 레이즈하면, 이미 말한 사람에게도 차례가 다시 돌아와요.'],
-            tip: '🧮 헷갈리면 [게임 진행] 탭의 베팅 계산기를 눌러가며 확인하세요!'
-          },
-          {
-            short: '플롭', badge: 'STEP 3 · 바닥 3장', actor: '시작: 남은 사람 중 SB',
-            title: '플롭 (공용 카드 3장 오픈)',
+            tip: '🧮 헷갈리면 [게임 진행] 탭의 베팅 계산기를 눌러가며 확인하세요!' },
+          { short: '플롭', badge: 'STEP 3 · 바닥 3장', actor: '시작: 남은 사람 중 SB', title: '플롭 (공용 카드 3장 오픈)',
             desc: '공용 카드 3장을 펼치고, <strong>남아 있는 사람 중 SB부터 시계 방향</strong>으로 새 베팅 라운드를 시작합니다.',
             bullets: [`아무도 안 걸었으면 “체크” 가능. 처음 거는 사람은 <strong>BB 금액(${lv.bb})</strong>으로 베팅해요.`, '새 라운드라 레이즈 횟수는 다시 <strong>0/3</strong>부터 시작합니다.'],
-            tip: '🔥 번 카드: 맨 위 카드 1장을 엎어 버린 뒤, 그다음 3장을 까세요!'
-          },
-          {
-            short: '턴', badge: 'STEP 4 · 바닥 4장', actor: '시작: 남은 사람 중 SB',
-            title: '턴 (4번째 카드 오픈)',
+            tip: '🔥 번 카드: 맨 위 카드 1장을 엎어 버린 뒤, 그다음 3장을 까세요!' },
+          { short: '턴', badge: 'STEP 4 · 바닥 4장', actor: '시작: 남은 사람 중 SB', title: '턴 (4번째 카드 오픈)',
             desc: '4번째 공용 카드를 펼치고 다시 <strong>SB부터 시계 방향</strong>으로 베팅합니다.',
             bullets: ['내 손패 2장 + 바닥 4장 중 제일 강한 5장을 생각하세요.', '칩을 내기 전 “콜!” “레이즈!”처럼 말로 먼저 선언하세요.'],
-            tip: '🔥 번 카드: 4번째 카드를 깔기 전에도 맨 위 1장을 버리고 1장을 오픈!'
-          },
-          {
-            short: '리버', badge: 'STEP 5 · 바닥 5장', actor: '시작: 남은 사람 중 SB',
-            title: '리버 (마지막 5번째 카드 오픈)',
+            tip: '🔥 번 카드: 4번째 카드를 깔기 전에도 맨 위 1장을 버리고 1장을 오픈!' },
+          { short: '리버', badge: 'STEP 5 · 바닥 5장', actor: '시작: 남은 사람 중 SB', title: '리버 (마지막 5번째 카드 오픈)',
             desc: '마지막 공용 카드가 깔리면 손패 2장 + 바닥 5장, 총 7장이 완성됩니다. 마지막 베팅을 하세요.',
             bullets: ['역시 <strong>남은 사람 중 SB부터</strong> 시작하며, 레이즈는 최대 3번!', '1명 빼고 모두 폴드하면 카드를 안 보여주고 그 사람이 팟을 가져갑니다.'],
-            tip: '🔥 번 카드: 마지막 카드 전에도 맨 위 1장을 버리고 1장을 오픈!'
-          },
-          {
-            short: '쇼다운', badge: 'STEP 6 · 승부 & 다음 판', actor: '다음 판: 버튼 ↻',
-            title: '쇼다운 & 다음 판',
+            tip: '🔥 번 카드: 마지막 카드 전에도 맨 위 1장을 버리고 1장을 오픈!' },
+          { short: '쇼다운', badge: 'STEP 6 · 승부 & 다음 판', actor: '다음 판: 버튼 ↻', title: '쇼다운 & 다음 판',
             desc: '남은 사람들끼리 카드를 공개해 <strong>가장 강한 5장 족보</strong>를 가진 사람이 팟을 가져갑니다!',
             bullets: ['족보가 헷갈리면 [족보] 탭을 보세요.', '동점이면 키커 비교 → 5장 모두 같으면 <strong>팟을 나눠요</strong>. 무늬(♠♥♦♣)는 우열이 없어요.', '끝나면 [게임 진행] 탭의 <strong>“다음 판 · 버튼 회전 ↻”</strong>을 눌러주세요!'],
-            tip: '🔄 다음 DEALER(흰색)가 카드를 걷어 섞고 새 판을 시작합니다.'
-          }
+            tip: '🔄 다음 DEALER(흰색)가 카드를 걷어 섞고 새 판을 시작합니다.' }
         ];
       }
       function renderGuide() {
@@ -3328,8 +3198,7 @@
         const lv = curLv();
         const step = steps[guideStepIdx];
         $('stepperProgressText').textContent = `${guideStepIdx + 1} / ${steps.length} 단계`;
-        const pillsEl = $('stepperPills');
-        pillsEl.innerHTML = steps.map((s, idx) => `
+        $('stepperPills').innerHTML = steps.map((s, idx) => `
           <button type="button" class="stepper-pill ${idx === guideStepIdx ? 'active' : (idx < guideStepIdx ? 'done' : '')}" data-step-idx="${idx}" aria-label="${idx + 1}단계 ${s.short}">
             <span class="sp-num">${idx + 1}</span><span class="sp-lbl">${s.short}</span>
           </button>`).join('');
@@ -3361,19 +3230,14 @@
           return catOk && qOk;
         });
         $('glossaryCountText').textContent = `${filtered.length}개 표시`;
-        const grid = $('glossaryGrid');
-        if (filtered.length === 0) {
-          grid.innerHTML = '<div class="card-sub" style="padding:10px 4px;">검색 결과가 없습니다. 다른 단어로 찾아보세요.</div>';
-          return;
-        }
-        grid.innerHTML = filtered.map(item => `
+        $('glossaryGrid').innerHTML = filtered.length === 0
+          ? '<div class="card-sub" style="padding:10px 4px;">검색 결과가 없습니다. 다른 단어로 찾아보세요.</div>'
+          : filtered.map(item => `
           <div class="glossary-item">
             <div class="g-head"><span class="g-term">${item.term}</span><span class="g-cat">${item.cat}</span></div>
             <p>${item.desc}</p>
           </div>`).join('');
       }
-
-      // ---------- Hands tab ----------
       function renderHands() {
         $('rankList').innerHTML = HAND_RANKINGS.map(h => {
           const cardsHtml = h.cards.map(([rank, suit, hi]) => `
@@ -3390,7 +3254,6 @@
         }).join('');
       }
 
-      // ---------- Table tab ----------
       function renderLimitTracker() {
         clampBetStep();
         const lv = curLv();
@@ -3401,7 +3264,6 @@
         const capped = raises >= MAX_RAISES;
         const next = capped ? null : ladder[step + 1].amt;
         const opening = !isPreflop() && step === 0;
-
         $('limitLevelTag').textContent = blindText(lv);
         $('limitRoundText').innerHTML = `<strong>${roundInfo().name}</strong> 라운드 · 누가 베팅·레이즈할 때마다 아래 노란 버튼을 눌러 주세요.`;
         $('limitCurrentLabel').textContent = cur === 0 ? '아직 아무도 안 걸음' : '콜 금액';
@@ -3412,44 +3274,33 @@
         $('limitCountBox').classList.toggle('capped', capped);
         $('limitNextBox').classList.toggle('capped', capped);
         $('capBanner').classList.toggle('visible', capped);
-
         const ladderEl = $('raiseLadder');
         ladderEl.style.gridTemplateColumns = `repeat(${ladder.length}, 1fr)`;
         ladderEl.innerHTML = ladder.map((item, idx) => `
           <div class="ladder-step ${idx === ladder.length - 1 ? 'cap' : ''} ${idx === step ? 'active' : ''}">
-            <span class="ls-lbl">${item.lbl}</span><span class="ls-val">${item.amt === 0 ? '0' : item.amt}</span>
+            <span class="ls-lbl">${item.lbl}</span><span class="ls-val">${item.amt}</span>
           </div>`).join('');
-
         const doBtn = $('raiseDoBtn');
         doBtn.disabled = capped;
         doBtn.textContent = capped ? '끝! 이제 콜 또는 폴드만' : (opening ? `누가 베팅함 → ${next}점` : `누가 레이즈함 (2배) → ${next}점`);
         $('raiseUndoBtn').disabled = step === 0;
-      }
-      function renderRoundSeg() {
-        $('roundSeg').innerHTML = ROUNDS.map(r => `
-          <button type="button" class="seg-btn round-btn ${r.key === state.phase ? 'active' : ''}" data-round="${r.key}" aria-pressed="${r.key === state.phase}">
-            <span>${r.name}</span><small>${r.desc}</small>
-          </button>`).join('');
       }
       function renderTable() {
         const pos = getPositions();
         const lv = curLv();
         const rIdx = ROUND_KEYS.indexOf(state.phase);
         const rName = roundInfo().name;
-        renderRoundSeg();
+        $('roundSeg').innerHTML = ROUNDS.map(r => `
+          <button type="button" class="seg-btn round-btn ${r.key === state.phase ? 'active' : ''}" data-round="${r.key}" aria-pressed="${r.key === state.phase}">
+            <span>${r.name}</span><small>${r.desc}</small>
+          </button>`).join('');
         $('handCountText').textContent = `#${state.handCount}`;
         $('feltLevel').textContent = isExpert() ? `LV ${lv.level} · ${rName}` : `${rName} 라운드`;
         $('feltBlinds').textContent = `SB ${lv.sb} / BB ${lv.bb}`;
         $('feltDealerHint').textContent = pos.dealer >= 0 ? `카드 돌리기: ${FIXED_FAMILY_NAMES[pos.dealer]}` : '남은 사람 없음';
-
         const winnerBanner = $('winnerBanner');
-        if (pos.activeCount === 1) {
-          winnerBanner.classList.add('visible');
-          $('winnerNameText').textContent = FIXED_FAMILY_NAMES[pos.winner];
-        } else {
-          winnerBanner.classList.remove('visible');
-        }
-
+        winnerBanner.classList.toggle('visible', pos.activeCount === 1);
+        if (pos.activeCount === 1) $('winnerNameText').textContent = FIXED_FAMILY_NAMES[pos.winner];
         if (pos.firstAct >= 0) {
           let label;
           if (isPreflop()) label = pos.headsUp ? '⚡ 프리플롭 · 먼저 말할 사람 (2명일 땐 딜러=SB)' : '⚡ 프리플롭 · 먼저 말할 사람 (BB 다음 사람)';
@@ -3467,7 +3318,6 @@
         $('legendBB').textContent = pos.bb >= 0 ? FIXED_FAMILY_NAMES[pos.bb] : '-';
         $('legendSBVal').textContent = `${lv.sb} 내기`;
         $('legendBBVal').textContent = `${lv.bb} 내기`;
-
         $('seatsLayer').innerHTML = FIXED_FAMILY_NAMES.map((name, idx) => {
           const isOut = state.outFlags[idx];
           const isFirst = pos.firstAct === idx;
@@ -3486,7 +3336,6 @@
               <div class="seat-badges">${badges.join('')}</div>
             </div>`;
         }).join('');
-
         $('playerListGrid').innerHTML = FIXED_FAMILY_NAMES.map((name, idx) => {
           const isOut = state.outFlags[idx];
           return `
@@ -3498,7 +3347,6 @@
               <button type="button" class="out-toggle-btn ${isOut ? 'is-out' : ''}" data-list-out="${idx}">${isOut ? '복귀' : '탈락'}</button>
             </div>`;
         }).join('');
-
         const nrBtn = $('nextRoundBtn');
         if (rIdx < ROUNDS.length - 1) {
           const nr = ROUNDS[rIdx + 1];
@@ -3514,18 +3362,15 @@
       }
       function setRound(key) {
         if (!ROUND_KEYS.includes(key)) return;
-        state.phase = key;
-        state.betStep = 0;
-        saveState();
-        renderTable();
+        state.phase = key; state.betStep = 0;
+        saveState(); renderTable();
       }
       function goNextRound() {
         const rIdx = ROUND_KEYS.indexOf(state.phase);
         if (rIdx >= ROUNDS.length - 1) return;
         setRound(ROUND_KEYS[rIdx + 1]);
         const pos = getPositions();
-        const who = pos.firstAct >= 0 ? FIXED_FAMILY_NAMES[pos.firstAct] : '-';
-        showToast(`🔥 번 카드 1장 버리고 ${roundInfo().name} 오픈! 먼저: ${who}`);
+        showToast(`🔥 번 카드 1장 버리고 ${roundInfo().name} 오픈! 먼저: ${pos.firstAct >= 0 ? FIXED_FAMILY_NAMES[pos.firstAct] : '-'}`);
       }
       function goNextHand() {
         const activeIds = getActiveSeats();
@@ -3533,24 +3378,18 @@
         state.history.push({ dealerIdx: state.dealerIdx, handCount: state.handCount });
         if (state.history.length > 30) state.history.shift();
         state.dealerIdx = nextActiveFrom(state.dealerIdx, new Set(activeIds));
-        state.handCount += 1;
-        state.phase = 'preflop';
-        state.betStep = 0;
-        saveState();
-        renderTable();
+        state.handCount += 1; state.phase = 'preflop'; state.betStep = 0;
+        saveState(); renderTable();
         showToast(`#${state.handCount}판 시작 · 딜러: ${FIXED_FAMILY_NAMES[state.dealerIdx]}`);
       }
       function togglePlayerOut(idx) {
-        const activeCount = getActiveSeats().length;
-        if (!state.outFlags[idx] && activeCount <= 1) { showToast('최소 1명은 남아 있어야 합니다'); return; }
+        if (!state.outFlags[idx] && getActiveSeats().length <= 1) { showToast('최소 1명은 남아 있어야 합니다'); return; }
         state.outFlags[idx] = !state.outFlags[idx];
         if (state.outFlags[idx] && state.dealerIdx === idx) state.dealerIdx = nextActiveFrom(idx, new Set(getActiveSeats()));
-        saveState();
-        renderTable();
+        saveState(); renderTable();
         showToast(state.outFlags[idx] ? `${FIXED_FAMILY_NAMES[idx]} 탈락 처리됨` : `${FIXED_FAMILY_NAMES[idx]} 복귀!`);
       }
 
-      // ---------- Timer (expert only) ----------
       function renderTimer() {
         const lv = BLIND_LEVELS[state.levelIdx];
         const nextLv = BLIND_LEVELS[state.levelIdx + 1] || null;
@@ -3574,10 +3413,7 @@
             <span class="sched-ladder">2×: ${item.r1} → ${item.r2} → ${item.r3}(캡)</span>
           </button>`).join('');
       }
-      function stopTimer() {
-        if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
-        timerRunning = false;
-      }
+      function stopTimer() { if (timerInterval) { clearInterval(timerInterval); timerInterval = null; } timerRunning = false; }
       function startTimer() {
         if (!isExpert()) return;
         ensureAudio();
@@ -3594,13 +3430,10 @@
           if (state.remainingSec > 0) {
             state.remainingSec -= 1;
             if (state.remainingSec === 0) {
-              stopTimer();
-              timerFlashing = true;
-              playChime();
+              stopTimer(); timerFlashing = true; playChime();
               showToast(`⏰ Lv${BLIND_LEVELS[state.levelIdx].level} 종료! 블라인드를 올려주세요`);
             }
-            saveState();
-            renderTimer();
+            saveState(); renderTimer();
           }
         }, 1000);
         renderTimer();
@@ -3609,17 +3442,18 @@
         stopTimer();
         state.levelIdx = Math.max(0, Math.min(BLIND_LEVELS.length - 1, idx));
         state.remainingSec = state.durationMin * 60;
-        state.betStep = 0;
-        timerFlashing = false;
-        saveState();
-        renderAll();
+        state.betStep = 0; timerFlashing = false;
+        saveState(); renderAll();
       }
 
-      // ---------- Chips tab ----------
       function renderChips() {
         const preset = CHIP_PRESETS[state.chipPreset] || CHIP_PRESETS[1000];
-        $('preset1000Btn').classList.toggle('active', state.chipPreset === 1000);
-        $('preset1500Btn').classList.toggle('active', state.chipPreset === 1500);
+        document.querySelectorAll('[data-preset]').forEach(btn => {
+          const on = Number(btn.dataset.preset) === state.chipPreset;
+          btn.classList.toggle('active', on);
+          btn.setAttribute('aria-pressed', String(on));
+        });
+        $('presetHint').innerHTML = PRESET_HINTS[state.chipPreset] || '';
         const perPersonPts = preset.chips.reduce((s, c) => s + c.value * c.perPlayer, 0);
         const perPersonCnt = preset.chips.reduce((s, c) => s + c.perPlayer, 0);
         $('chipPerPersonPts').textContent = `${perPersonPts.toLocaleString()}점`;
@@ -3637,7 +3471,6 @@
           </div>`).join('');
       }
 
-      // ---------- Navigation ----------
       function switchTab(tabName) {
         if (tabName === 'timer' && !isExpert()) tabName = 'learn';
         currentTab = tabName;
@@ -3645,116 +3478,66 @@
         document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tabName));
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
-      function renderAll() {
-        renderMode();
-        renderRules();
-        renderGuide();
-        renderGlossary();
-        renderChips();
-        renderTimer();
-        renderTable();
-      }
+      function renderAll() { renderMode(); renderRules(); renderGuide(); renderGlossary(); renderChips(); renderTimer(); renderTable(); }
 
-      // ---------- Events ----------
       document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
       $('topTimerPill').addEventListener('click', () => switchTab('timer'));
       $('modeBtn').addEventListener('click', () => { if (isExpert()) setMode('beginner'); else openModal('modeModal'); });
       $('openExpertBtn').addEventListener('click', () => openModal('modeModal'));
       $('modeCancelBtn').addEventListener('click', () => closeModal('modeModal'));
       $('modeConfirmBtn').addEventListener('click', () => { closeModal('modeModal'); setMode('expert'); });
-      ['modeModal', 'resetModal'].forEach(id => {
-        $(id).addEventListener('click', e => { if (e.target.id === id) closeModal(id); });
-      });
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') { closeModal('modeModal'); closeModal('resetModal'); }
-      });
-
+      ['modeModal', 'resetModal'].forEach(id => $(id).addEventListener('click', e => { if (e.target.id === id) closeModal(id); }));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal('modeModal'); closeModal('resetModal'); } });
       document.querySelectorAll('[data-go-tab]').forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.goTab)));
       document.querySelectorAll('[data-go-anchor]').forEach(btn => btn.addEventListener('click', () => {
         const el = $(btn.dataset.goAnchor);
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }));
-
       $('stepperPills').addEventListener('click', e => {
         const b = e.target.closest('[data-step-idx]');
-        if (!b) return;
-        guideStepIdx = Number(b.dataset.stepIdx);
-        renderGuide();
+        if (b) { guideStepIdx = Number(b.dataset.stepIdx); renderGuide(); }
       });
       $('stepperPrevBtn').addEventListener('click', () => { if (guideStepIdx > 0) { guideStepIdx -= 1; renderGuide(); } });
       $('stepperNextBtn').addEventListener('click', () => { guideStepIdx = (guideStepIdx + 1) % getWalkthroughSteps().length; renderGuide(); });
-
       $('glossarySearchInput').addEventListener('input', renderGlossary);
       $('glossaryFilters').addEventListener('click', e => {
         const b = e.target.closest('[data-g-cat]');
-        if (!b) return;
-        glossaryCat = b.dataset.gCat;
-        renderGlossary();
+        if (b) { glossaryCat = b.dataset.gCat; renderGlossary(); }
       });
-
       document.querySelectorAll('[data-qa-toggle]').forEach(btn => btn.addEventListener('click', () => {
-        const item = btn.closest('.qa-item');
-        if (item) item.classList.toggle('open');
+        const item = btn.closest('.qa-item'); if (item) item.classList.toggle('open');
       }));
-
-      // Table
-      $('roundSeg').addEventListener('click', e => {
-        const b = e.target.closest('[data-round]');
-        if (b) setRound(b.dataset.round);
-      });
+      $('roundSeg').addEventListener('click', e => { const b = e.target.closest('[data-round]'); if (b) setRound(b.dataset.round); });
       $('nextRoundBtn').addEventListener('click', goNextRound);
       $('nextHandBtn').addEventListener('click', goNextHand);
       $('prevHandBtn').addEventListener('click', () => {
         if (state.history.length === 0) return;
         const last = state.history.pop();
-        state.dealerIdx = last.dealerIdx;
-        state.handCount = last.handCount;
-        state.phase = 'preflop';
-        state.betStep = 0;
-        saveState();
-        renderTable();
+        state.dealerIdx = last.dealerIdx; state.handCount = last.handCount; state.phase = 'preflop'; state.betStep = 0;
+        saveState(); renderTable();
       });
-      $('playerListGrid').addEventListener('click', e => {
-        const b = e.target.closest('[data-list-out]');
-        if (b) togglePlayerOut(Number(b.dataset.listOut));
-      });
+      $('playerListGrid').addEventListener('click', e => { const b = e.target.closest('[data-list-out]'); if (b) togglePlayerOut(Number(b.dataset.listOut)); });
       $('raiseDoBtn').addEventListener('click', () => {
         if (raisesUsed() >= MAX_RAISES) return;
         const opening = !isPreflop() && state.betStep === 0;
-        state.betStep += 1;
-        clampBetStep();
+        state.betStep += 1; clampBetStep();
         const amt = getLadder()[state.betStep].amt;
-        saveState();
-        renderLimitTracker();
+        saveState(); renderLimitTracker();
         if (opening) showToast(`첫 베팅 ${amt}점! 다음 사람은 콜·레이즈·폴드`);
         else if (raisesUsed() >= MAX_RAISES) showToast(`🛑 3번째 레이즈 ${amt}점 · 이제 콜/폴드만`);
         else showToast(`${raisesUsed()}번째 레이즈 → ${amt}점`);
       });
-      $('raiseUndoBtn').addEventListener('click', () => {
-        if (state.betStep > 0) { state.betStep -= 1; saveState(); renderLimitTracker(); }
-      });
+      $('raiseUndoBtn').addEventListener('click', () => { if (state.betStep > 0) { state.betStep -= 1; saveState(); renderLimitTracker(); } });
       $('resetGameBtn').addEventListener('click', () => openModal('resetModal'));
       $('resetCancelBtn').addEventListener('click', () => closeModal('resetModal'));
       $('resetConfirmBtn').addEventListener('click', () => {
         state.outFlags = [false, false, false, false, false, false];
-        state.dealerIdx = 0;
-        state.handCount = 1;
-        state.history = [];
-        state.phase = 'preflop';
-        state.betStep = 0;
-        closeModal('resetModal');
-        saveState();
-        renderTable();
+        state.dealerIdx = 0; state.handCount = 1; state.history = []; state.phase = 'preflop'; state.betStep = 0;
+        closeModal('resetModal'); saveState(); renderTable();
         showToast('새 게임(#1판 · 딜러 아빠)으로 초기화!');
       });
-
-      // Timer
       $('timerToggleBtn').addEventListener('click', () => { if (timerRunning) { stopTimer(); renderTimer(); } else startTimer(); });
-      $('timerResetBtn').addEventListener('click', () => {
-        stopTimer(); timerFlashing = false;
-        state.remainingSec = state.durationMin * 60;
-        saveState(); renderTimer();
-      });
+      $('timerResetBtn').addEventListener('click', () => { stopTimer(); timerFlashing = false; state.remainingSec = state.durationMin * 60; saveState(); renderTimer(); });
       $('timerNextLvBtn').addEventListener('click', () => {
         if (state.levelIdx < BLIND_LEVELS.length - 1) {
           selectLevel(state.levelIdx + 1);
@@ -3762,10 +3545,7 @@
           showToast(`Lv${lv.level} (${lv.sb}/${lv.bb}) 준비 완료!`);
         } else showToast('이미 마지막 레벨(Lv10)입니다');
       });
-      $('scheduleList').addEventListener('click', e => {
-        const b = e.target.closest('[data-lv-idx]');
-        if (b) selectLevel(Number(b.dataset.lvIdx));
-      });
+      $('scheduleList').addEventListener('click', e => { const b = e.target.closest('[data-lv-idx]'); if (b) selectLevel(Number(b.dataset.lvIdx)); });
       document.querySelectorAll('.dur-btn').forEach(btn => btn.addEventListener('click', () => {
         stopTimer(); timerFlashing = false;
         state.durationMin = Number(btn.dataset.min);
@@ -3773,23 +3553,18 @@
         saveState(); renderTimer();
         showToast(`레벨 시간: ${state.durationMin}분`);
       }));
-      $('soundToggleBtn').addEventListener('click', () => {
-        state.soundOn = !state.soundOn;
-        saveState(); renderTimer();
-        if (state.soundOn) { ensureAudio(); playChime(); }
-      });
+      $('soundToggleBtn').addEventListener('click', () => { state.soundOn = !state.soundOn; saveState(); renderTimer(); if (state.soundOn) { ensureAudio(); playChime(); } });
       $('testChimeBtn').addEventListener('click', () => {
         if (!state.soundOn) { state.soundOn = true; saveState(); }
         ensureAudio(); playChime();
         timerFlashing = true; renderTimer();
         setTimeout(() => { timerFlashing = false; renderTimer(); }, 1500);
       });
+      document.querySelectorAll('[data-preset]').forEach(btn => btn.addEventListener('click', () => {
+        state.chipPreset = Number(btn.dataset.preset);
+        saveState(); renderChips();
+      }));
 
-      // Chips
-      $('preset1000Btn').addEventListener('click', () => { state.chipPreset = 1000; saveState(); renderChips(); });
-      $('preset1500Btn').addEventListener('click', () => { state.chipPreset = 1500; saveState(); renderChips(); });
-
-      // ---------- Hand simulation (원본 유지) ----------
       const SIM_SEAT_COORDS = [
         { x: 50, y: 10 }, // 0 아빠
         { x: 86, y: 30 }, // 1 엄마
